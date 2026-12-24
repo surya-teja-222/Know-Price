@@ -94,7 +94,7 @@ export default function footer() {
                                 </svg>
                             </a>
                             <a
-                                href="https://www.linkedin.com/in/suryateja222/"
+                                href="https://www.linkedin.com/in/suryadw/"
                                 className=" group"
                             >
                                 <svg
